@@ -23,6 +23,7 @@ First, choose an AI provider (GPT, Claude, Grok, etc.) and generate an API key o
 
 **System Prompt:**
 Defines how the AI should behave, its tone, and its persona (like creating a character).
+You don't need to define a system prompt, but it's nice to have in some cases.
 
 **User Prompt:**
 The actual task, question, or request you are sending to the AI.
